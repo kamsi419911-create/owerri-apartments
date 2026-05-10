@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Top Owerri Apartments — Verified Homes in Owerri</title>
+<meta name="description" content="Find verified apartments for rent in Owerri. New Owerri, World Bank, Ikenegbu, and more. No agent runaround — just real listings." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f7f4ee;
+    --ink: #1a1a1a;
+    --ink-soft: #4a4a4a;
+    --accent: #b8451f;
+    --accent-deep: #8a3216;
+    --gold: #c9a961;
+    --line: #d9d3c5;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Manrope', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .display { font-family: 'Fraunces', serif; font-weight: 500; letter-spacing: -0.02em; }
+  .container { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+
+  /* NAV */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(247, 244, 238, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 24px; max-width: 1240px; margin: 0 auto;
+  }
+  .logo { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
+  .logo span { color: var(--accent); }
+  .nav-links { display: flex; gap: 32px; }
+  .nav-links a { color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 500; }
+  .nav-links a:hover { color: var(--accent); }
+  .nav-cta {
+    background: var(--ink); color: var(--bg);
+    padding: 10px 20px; border-radius: 999px;
+    text-decoration: none; font-size: 14px; font-weight: 600;
+    transition: background 0.2s;
+  }
+  .nav-cta:hover { background: var(--accent); }
+  @media (max-width: 720px) { .nav-links { display: none; } }
+
+  /* HERO */
+  .hero { padding: 80px 0 60px; position: relative; overflow: hidden; }
+  .hero-grid {
+    display: grid; grid-template-columns: 1.1fr 1fr; gap: 60px;
+    align-items: center;
+  }
+  .hero-eyebrow {
+    display: inline-block; padding: 6px 14px;
+    background: rgba(184, 69, 31, 0.08);
+    color: var(--accent); border-radius: 999px;
+    font-size: 12px; font-weight: 600; letter-spacing: 0.05em;
+    text-transform: uppercase; margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-family: 'Fraunces', serif; font-weight: 500;
+    font-size: clamp(40px, 6vw, 72px); line-height: 1.02;
+    letter-spacing: -0.03em; margin-bottom: 24px;
+  }
+  .hero h1 em { font-style: italic; color: var(--accent); font-weight: 400; }
+  .hero p {
+    font-size: 18px; color: var(--ink-soft);
+    max-width: 480px; margin-bottom: 36px;
+  }
+  .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--ink); color: var(--bg);
+    padding: 16px 28px; border-radius: 999px;
+    text-decoration: none; font-weight: 600; font-size: 15px;
+    display: inline-flex; align-items: center; gap: 8px;
+    transition: transform 0.2s, background 0.2s;
+  }
+  .btn-primary:hover { background: var(--accent); transform: translateY(-2px); }
+  .btn-secondary {
+    background: transparent; color: var(--ink);
+    padding: 16px 28px; border-radius: 999px;
+    text-decoration: none; font-weight: 600; font-size: 15px;
+    border: 1.5px solid var(--ink);
+    transition: background 0.2s, color 0.2s;
+  }
+  .btn-secondary:hover { background: var(--ink); color: var(--bg); }
+  .hero-image {
+    position: relative; height: 520px;
+    border-radius: 12px; overflow: hidden;
+    background-image: url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=900&q=80');
+    background-size: cover; background-position: center;
+    box-shadow: 0 30px 60px -20px rgba(0,0,0,0.25);
+  }
+  .hero-image::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 50%, rgba(0,0,0,0.3));
+  }
+  .hero-badge {
+    position: absolute; bottom: 24px; left: 24px;
+    background: rgba(255,255,255,0.95); backdrop-filter: blur(10px);
+    padding: 14px 18px; border-radius: 12px;
+    z-index: 2; display: flex; gap: 12px; align-items: center;
+  }
+  .hero-badge-num { font-family: 'Fraunces', serif; font-size: 28px; font-weight: 600; color: var(--accent); }
+  .hero-badge-label { font-size: 12px; color: var(--ink-soft); line-height: 1.3; }
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    .hero-image { height: 400px; }
+  }
+
+  /* TRUST STRIP */
+  .trust {
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 28px 0;
+    background: rgba(255,255,255,0.4);
+  }
+  .trust-inner {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 32px; text-align: center;
+  }
+  .trust-item-num { font-family: 'Fraunces', serif; font-size: 32px; font-weight: 600; }
+  .trust-item-label { font-size: 13px; color: var(--ink-soft); margin-top: 4px; }
+  @media (max-width: 720px) { .trust-inner { grid-template-columns: repeat(2, 1fr); gap: 24px; } }
+
+  /* LISTINGS */
+  .listings { padding: 100px 0; }
+  .section-head { display: flex; justify-content: space-between; align-items: end; margin-bottom: 48px; flex-wrap: wrap; gap: 20px; }
+  .section-head h2 {
+    font-family: 'Fraunces', serif; font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500; letter-spacing: -0.02em; line-height: 1.05;
+  }
+  .section-head h2 em { font-style: italic; color: var(--accent); }
+  .section-head p { color: var(--ink-soft); max-width: 360px; font-size: 15px; }
+
+  .filter-bar {
+    display: flex; gap: 8px; margin-bottom: 36px; flex-wrap: wrap;
+  }
+  .filter-pill {
+    background: transparent; border: 1px solid var(--line);
+    padding: 10px 18px; border-radius: 999px;
+    font-size: 13px; font-weight: 500; color: var(--ink);
+    cursor: pointer; transition: all 0.2s;
+    font-family: 'Manrope', sans-serif;
+  }
+  .filter-pill:hover { border-color: var(--ink); }
+  .filter-pill.active { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+  .grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
+  }
+  @media (max-width: 980px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+
+  .card {
+    background: var(--card); border-radius: 14px; overflow: hidden;
+    border: 1px solid var(--line);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex; flex-direction: column;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -15px rgba(0,0,0,0.15); }
+  .card-image {
+    height: 240px; background-size: cover; background-position: center;
+    position: relative;
+  }
+  .card-tag {
+    position: absolute; top: 14px; left: 14px;
+    background: rgba(255,255,255,0.95); backdrop-filter: blur(10px);
+    padding: 6px 12px; border-radius: 999px;
+    font-size: 11px; font-weight: 600; letter-spacing: 0.05em;
+    text-transform: uppercase; color: var(--ink);
+  }
+  .card-tag.verified { background: var(--ink); color: var(--bg); }
+  .card-body { padding: 22px; flex: 1; display: flex; flex-direction: column; }
+  .card-loc { font-size: 12px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px; }
+  .card-title {
+    font-family: 'Fraunces', serif; font-size: 22px; font-weight: 500;
+    letter-spacing: -0.01em; margin-bottom: 12px; line-height: 1.2;
+  }
+  .card-meta {
+    display: flex; gap: 16px; font-size: 13px; color: var(--ink-soft);
+    margin-bottom: 18px; padding-bottom: 18px; border-bottom: 1px solid var(--line);
+  }
+  .card-meta span { display: flex; align-items: center; gap: 5px; }
+  .card-footer {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: auto;
+  }
+  .card-price { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 600; }
+  .card-price small { font-size: 12px; color: var(--ink-soft); font-weight: 400; font-family: 'Manrope', sans-serif; }
+  .card-cta {
+    background: var(--ink); color: var(--bg);
+    padding: 9px 16px; border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 600;
+    transition: background 0.2s;
+  }
+  .card-cta:hover { background: var(--accent); }
+
+  /* HOW IT WORKS */
+  .how {
+    background: var(--ink); color: var(--bg);
+    padding: 100px 0; position: relative; overflow: hidden;
+  }
+  .how::before {
+    content: ""; position: absolute; top: -100px; right: -100px;
+    width: 400px; height: 400px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(184,69,31,0.15), transparent 70%);
+  }
+  .how h2 {
+    font-family: 'Fraunces', serif; font-size: clamp(32px, 4vw, 52px);
+    font-weight: 500; letter-spacing: -0.02em; max-width: 700px;
+    margin-bottom: 60px; line-height: 1.05;
+  }
+  .how h2 em { font-style: italic; color: var(--gold); }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  @media (max-width: 760px) { .steps { grid-template-columns: 1fr; gap: 32px; } }
+  .step-num {
+    font-family: 'Fraunces', serif; font-size: 56px; font-weight: 500;
+    color: var(--gold); line-height: 1; margin-bottom: 16px;
+  }
+  .step h3 {
+    font-family: 'Fraunces', serif; font-size: 22px; font-weight: 500;
+    margin-bottom: 10px;
+  }
+  .step p { color: rgba(247, 244, 238, 0.7); font-size: 15px; }
+
+  /* CTA */
+  .cta {
+    padding: 120px 0; text-align: center;
+    background:
+      radial-gradient(ellipse at top, rgba(184,69,31,0.08), transparent 60%),
+      var(--bg);
+  }
+  .cta h2 {
+    font-family: 'Fraunces', serif; font-size: clamp(36px, 5vw, 60px);
+    font-weight: 500; letter-spacing: -0.03em; max-width: 720px;
+    margin: 0 auto 24px; line-height: 1.05;
+  }
+  .cta h2 em { font-style: italic; color: var(--accent); }
+  .cta p { color: var(--ink-soft); max-width: 520px; margin: 0 auto 36px; font-size: 17px; }
+  .cta-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn-whatsapp {
+    background: #25D366; color: white;
+    padding: 16px 28px; border-radius: 999px;
+    text-decoration: none; font-weight: 600; font-size: 15px;
+    display: inline-flex; align-items: center; gap: 10px;
+    transition: transform 0.2s;
+  }
+  .btn-whatsapp:hover { transform: translateY(-2px); }
+  .btn-email {
+    background: var(--ink); color: var(--bg);
+    padding: 16px 28px; border-radius: 999px;
+    text-decoration: none; font-weight: 600; font-size: 15px;
+    display: inline-flex; align-items: center; gap: 10px;
+    transition: transform 0.2s, background 0.2s;
+  }
+  .btn-email:hover { transform: translateY(-2px); background: var(--accent); }
+
+  /* FOOTER */
+  footer {
+    background: var(--ink); color: rgba(247,244,238,0.7);
+    padding: 60px 0 32px; font-size: 14px;
+  }
+  .footer-grid {
+    display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px;
+    margin-bottom: 40px;
+  }
+  .footer-grid h4 { color: var(--bg); font-family: 'Fraunces', serif; font-size: 16px; font-weight: 500; margin-bottom: 16px; }
+  .footer-grid a { color: rgba(247,244,238,0.7); text-decoration: none; display: block; margin-bottom: 8px; }
+  .footer-grid a:hover { color: var(--gold); }
+  .footer-bottom {
+    padding-top: 24px; border-top: 1px solid rgba(247,244,238,0.1);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    font-size: 13px;
+  }
+  @media (max-width: 720px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
+
+  /* Reveal animation */
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.8s, transform 0.8s; }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo">Top Owerri <span>Apartments</span></div>
+    <div class="nav-links">
+      <a href="#listings">Listings</a>
+      <a href="#how">How It Works</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="#contact" class="nav-cta">List a Property</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-eyebrow">Verified · Owerri-Wide</span>
+        <h1>The right apartment, <em>without</em> the runaround.</h1>
+        <p>Real listings from real landlords across New Owerri, World Bank, Ikenegbu, and beyond. We physically inspect every unit before it goes live.</p>
+        <div class="hero-ctas">
+          <a href="#listings" class="btn-primary">Browse Apartments →</a>
+          <a href="#contact" class="btn-secondary">Talk to Us</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-badge">
+          <div class="hero-badge-num">100%</div>
+          <div class="hero-badge-label">Inspected<br/>before listing</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="container">
+    <div class="trust-inner">
+      <div><div class="trust-item-num">120+</div><div class="trust-item-label">Active Listings</div></div>
+      <div><div class="trust-item-num">8</div><div class="trust-item-label">Owerri Districts</div></div>
+      <div><div class="trust-item-num">₦150k</div><div class="trust-item-label">Starting Rent</div></div>
+      <div><div class="trust-item-num">24hr</div><div class="trust-item-label">Inspection Booking</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="listings" id="listings">
+  <div class="container">
+    <div class="section-head">
+      <h2>Featured <em>apartments</em></h2>
+      <p>Hand-picked listings updated weekly. Every unit verified by our team on the ground.</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-pill active" data-filter="all">All</button>
+      <button class="filter-pill" data-filter="new-owerri">New Owerri</button>
+      <button class="filter-pill" data-filter="world-bank">World Bank</button>
+      <button class="filter-pill" data-filter="ikenegbu">Ikenegbu</button>
+      <button class="filter-pill" data-filter="aladinma">Aladinma</button>
+    </div>
+
+    <div class="grid" id="listings-grid">
+
+      <div class="card" data-area="new-owerri">
+        <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800&q=80');">
+          <span class="card-tag verified">Verified</span>
+        </div>
+        <div class="card-body">
+          <div class="card-loc">New Owerri</div>
+          <div class="card-title">Modern 2-Bedroom Flat with Borehole</div>
+          <div class="card-meta">
+            <span>🛏 2 Beds</span>
+            <span>🚿 2 Baths</span>
+            <span>🚗 Parking</span>
+          </div>
+          <div class="card-footer">
+            <div class="card-price">₦850k <small>/year</small></div>
+            <a href="#contact" class="card-cta">Inspect</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-area="world-bank">
+        <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80');">
+          <span class="card-tag verified">Verified</span>
+        </div>
+        <div class="card-body">
+          <div class="card-loc">World Bank Estate</div>
+          <div class="card-title">Self-Contained Studio, Newly Painted</div>
+          <div class="card-meta">
+            <span>🛏 Studio</span>
+            <span>🚿 1 Bath</span>
+            <span>⚡ Prepaid</span>
+          </div>
+          <div class="card-footer">
+            <div class="card-price">₦350k <small>/year</small></div>
+            <a href="#contact" class="card-cta">Inspect</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-area="ikenegbu">
+        <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=80');">
+          <span class="card-tag verified">Verified</span>
+        </div>
+        <div class="card-body">
+          <div class="card-loc">Ikenegbu Layout</div>
+          <div class="card-title">Spacious 3-Bedroom Duplex</div>
+          <div class="card-meta">
+            <span>🛏 3 Beds</span>
+            <span>🚿 3 Baths</span>
+            <span>🏠 Duplex</span>
+          </div>
+          <div class="card-footer">
+            <div class="card-price">₦1.8m <small>/year</small></div>
+            <a href="#contact" class="card-cta">Inspect</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-area="aladinma">
+        <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80');">
+          <span class="card-tag">New</span>
+        </div>
+        <div class="card-body">
+          <div class="card-loc">Aladinma</div>
+          <div class="card-title">Cozy 1-Bedroom with Generator</div>
+          <div class="card-meta">
+            <span>🛏 1 Bed</span>
+            <span>🚿 1 Bath</span>
+            <span>⚡ 24/7 Power</span>
+          </div>
+          <div class="card-footer">
+            <div class="card-price">₦450k <small>/year</small></div>
+            <a href="#contact" class="card-cta">Inspect</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-area="new-owerri">
+        <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80');">
+          <span class="card-tag verified">Verified</span>
+        </div>
+        <div class="card-body">
+          <div class="card-loc">New Owerri</div>
+          <div class="card-title">Luxury 2-Bed with Smart Home Features</div>
+          <div class="card-meta">
+            <span>🛏 2 Beds</span>
+            <span>🚿 2 Baths</span>
+            <span>📡 Wi-Fi Ready</span>
+          </div>
+          <div class="card-footer">
+            <div class="card-price">₦1.2m <small>/year</small></div>
+            <a href="#contact" class="card-cta">Inspect</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-area="world-bank">
+        <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=80');">
+          <span class="card-tag">New</span>
+        </div>
+        <div class="card-body">
+          <div class="card-loc">World Bank Estate</div>
+          <div class="card-title">Mini-Flat in Gated Compound</div>
+          <div class="card-meta">
+            <span>🛏 1 Bed</span>
+            <span>🚿 1 Bath</span>
+            <span>🔒 Secure</span>
+          </div>
+          <div class="card-footer">
+            <div class="card-price">₦600k <small>/year</small></div>
+            <a href="#contact" class="card-cta">Inspect</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="container">
+    <h2>Apartment hunting in Owerri shouldn't be a <em>full-time job.</em></h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Tell us what you want</h3>
+        <p>Budget, area, size, must-haves. WhatsApp us or fill the form. Takes 60 seconds.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>We send matches</h3>
+        <p>Real photos, real prices, real landlord contact. Only verified units, never duplicates.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Inspect & move in</h3>
+        <p>We arrange the inspection and walk you through the agreement. Commission only on successful move-in.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="container">
+    <h2>Ready to find <em>home?</em></h2>
+    <p>Tell us your budget and preferred area. We'll have 3–5 verified options in your inbox within 24 hours.</p>
+    <div class="cta-buttons">
+      <a href="https://wa.me/2348000000000?text=Hi%2C%20I'm%20looking%20for%20an%20apartment%20in%20Owerri" class="btn-whatsapp">💬 Chat on WhatsApp</a>
+      <a href="mailto:hello@toposwerriapartments.com" class="btn-email">✉ Send an Email</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Top Owerri Apartments</h4>
+        <p style="margin-bottom: 12px;">The verified apartment listing service for Owerri, Imo State.</p>
+        <p style="font-size: 13px;">Built with care in Owerri.</p>
+      </div>
+      <div>
+        <h4>Areas</h4>
+        <a href="#">New Owerri</a>
+        <a href="#">World Bank</a>
+        <a href="#">Ikenegbu</a>
+        <a href="#">Aladinma</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#how">How It Works</a>
+        <a href="#contact">Contact</a>
+        <a href="#">List Your Property</a>
+      </div>
+      <div>
+        <h4>Reach Us</h4>
+        <a href="https://wa.me/2348000000000">WhatsApp</a>
+        <a href="mailto:hello@toposwerriapartments.com">Email</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Top Owerri Apartments</span>
+      <span>Owerri, Imo State, Nigeria</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Filter pills
+  const pills = document.querySelectorAll('.filter-pill');
+  const cards = document.querySelectorAll('.card');
+  pills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      pills.forEach(p => p.classList.remove('active'));
+      pill.classList.add('active');
+      const filter = pill.dataset.filter;
+      cards.forEach(card => {
+        if (filter === 'all' || card.dataset.area === filter) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.card, .step, .trust-inner > div');
+  reveals.forEach(el => el.classList.add('reveal'));
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
